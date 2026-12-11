@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <rect width="400" height="360" fill="#D9E2EE"/>
+  <rect x="0" y="0" width="400" height="360" fill="url(#g)" opacity="0.5"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  
+      <path d="M200 110 C 190 110 187 122 187 130 L 180 230 L 220 230 L 213 130 C 213 122 210 110 200 110 Z"
+        fill="#C2D2E4" stroke="#5B7DA8" stroke-width="2"/>
+      <path d="M187 130 C 195 136 205 136 213 130" fill="none" stroke="#5B7DA8" stroke-width="1.5"/>
+    
+  <text x="200" y="305" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#4A3F34" font-style="italic">Striped Midi Dress</text>
+  <text x="200" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="3" fill="#9C7E47">MAISON LUMIÈRE</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <rect width="400" height="360" fill="#4A4642"/>
+  <rect x="0" y="0" width="400" height="360" fill="url(#g)" opacity="0.5"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  
+      <path d="M170 180 L 170 240 L 230 240 L 230 180 C 220 175 180 175 170 180 Z" fill="#5A554F" stroke="#C9A867" stroke-width="2"/>
+      <path d="M170 180 C 195 168 205 168 230 180" fill="none" stroke="#C9A867" stroke-width="1.5"/>
+    
+  <text x="200" y="305" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#FFFFFF" font-style="italic">Wide-Leg Lounge Pant</text>
+  <text x="200" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="3" fill="#C9A867">MAISON LUMIÈRE</text>
+</svg>

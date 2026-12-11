@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <rect width="400" height="360" fill="#F2EDE4"/>
+  <path d="M200 95 C 188 95 184 110 184 120 L 170 250 L 230 250 L 216 120 C 216 110 212 95 200 95 Z" fill="#EFE7D6" stroke="#C9A867" stroke-width="2"/>
+  <circle cx="200" cy="105" r="9" fill="#EFE7D6" stroke="#C9A867" stroke-width="2"/>
+  <text x="200" y="305" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#9C8B7A" font-style="italic">Maison Lumière</text>
+  <text x="200" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="3" fill="#B8975B">BOUTIQUE</text>
+</svg>
