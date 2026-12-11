@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <rect width="400" height="360" fill="#F7F3EC"/>
+  <rect x="0" y="0" width="400" height="360" fill="url(#g)" opacity="0.5"/>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  
+      <path d="M200 95 C 188 95 184 110 184 120 C 184 150 190 175 195 200 L 175 250 L 225 250 L 205 200 C 210 175 216 150 216 120 C 216 110 212 95 200 95 Z"
+        fill="#EFE7D6" stroke="#C9A867" stroke-width="2"/>
+      <circle cx="200" cy="105" r="9" fill="#EFE7D6" stroke="#C9A867" stroke-width="2"/>
+    
+  <text x="200" y="305" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#4A3F34" font-style="italic">Elara Mermaid Gown</text>
+  <text x="200" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="3" fill="#9C7E47">MAISON LUMIÈRE</text>
+</svg>
